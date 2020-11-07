@@ -1,0 +1,1 @@
+Hier entsteht das Conspiratio Wiki, welches als Dokumentation und Handbuch für Spieler dienen soll.
