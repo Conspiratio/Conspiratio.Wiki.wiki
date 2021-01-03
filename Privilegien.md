@@ -129,7 +129,7 @@ Voraussetzungen: Das Amt des Priesters
 Funktion: Die Arbeiter in den Produktionsstätten des Spielers schuften härter.
 
 **33. Ein Fest geben**  
-Voraussetzungen: Mind. der Titel Bürger und es muss ein Wohnsitz vorhanden sein 
+Voraussetzungen: Mind. der Titel Bürger und es muss ein Wohnsitz vorhanden sein  
 Funktion: Der Spieler kann ein Fest veranstalten, welches sein Ansehen bei Würdenträgern steigern kann.
 
 **34. Jurist aufsuchen**  
