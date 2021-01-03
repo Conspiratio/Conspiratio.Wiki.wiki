@@ -48,7 +48,7 @@ Funktion: Ermöglicht es dem Spieler die Rohstoffpreise anderer Städte einzuseh
 Voraussetzungen: Das Amt des Finanzberaters  
 Funktion: Ermöglicht es dem Spieler die Rohstoffpreise zufällig zu beeinflussen.  
 
-**13. Merchant _(vorübergehend deaktiviert)_**
+**13. Merchant _(vorübergehend deaktiviert)_**  
 Voraussetzungen: Das Amt des Finanzministers  
 Funktion: Ermöglicht es dem Spieler die Rohstoffpreise gezielt zu beeinflussen.
 
