@@ -80,7 +80,7 @@ Funktion: Spionage- und Sabotageakte der Konkurrenten sind viel seltener erfolgr
 Voraussetzungen: Das Amt des Henkers  
 Funktion: Ermöglicht es dem Spieler, jemanden zu berühren und dadurch dessen Ansehen zu schmälern.
 
-**21. Korruptionsgelder **  
+**21. Korruptionsgelder**  
 Voraussetzungen: Das Amt der Stadtwache  
 Funktion: Der Spieler erhält gelegentlich kleine Bestechungsgelder.
 
